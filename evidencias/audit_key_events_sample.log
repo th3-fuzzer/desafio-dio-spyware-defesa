@@ -1,0 +1,87 @@
+====================================================================
+  SIMULADOR DE AUDITORIA DE EVENTOS DE TECLADO
+  Finalidade: Educacional / Defesa Cibernetica (Blue Team)
+  Projeto: desafio-dio-spyware-defesa
+  Autor: th3-fuzzer
+  Data: 2026-11-26
+====================================================================
+
+[INICIO DA SESSAO]
+[2026-11-26 19:00:01] Listener de teclado iniciado (modo auditoria educacional)
+[2026-11-26 19:00:01] Limite configurado: 50 eventos | Arquivo de log: audit_key_events.log
+[2026-11-26 19:00:01] Pressione ESC a qualquer momento para encerrar.
+
+--------------------------------------------------------------------
+  EVENTOS CAPTURADOS
+--------------------------------------------------------------------
+
+[2026-11-26 19:00:04] [EVENTO #01] Tecla regular: 's'
+[2026-11-26 19:00:04] [EVENTO #02] Tecla regular: 'e'
+[2026-11-26 19:00:04] [EVENTO #03] Tecla regular: 'g'
+[2026-11-26 19:00:05] [EVENTO #04] Tecla regular: 'u'
+[2026-11-26 19:00:05] [EVENTO #05] Tecla regular: 'r'
+[2026-11-26 19:00:05] [EVENTO #06] Tecla regular: 'a'
+[2026-11-26 19:00:05] [EVENTO #07] Tecla regular: 'n'
+[2026-11-26 19:00:05] [EVENTO #08] Tecla regular: 'c'
+[2026-11-26 19:00:06] [EVENTO #09] Tecla regular: 'a'
+[2026-11-26 19:00:06] [EVENTO #10] Tecla especial: Key.space
+[2026-11-26 19:00:07] [EVENTO #11] Tecla regular: 'o'
+[2026-11-26 19:00:07] [EVENTO #12] Tecla regular: 'f'
+[2026-11-26 19:00:07] [EVENTO #13] Tecla regular: 'e'
+[2026-11-26 19:00:08] [EVENTO #14] Tecla regular: 'n'
+[2026-11-26 19:00:08] [EVENTO #15] Tecla regular: 's'
+[2026-11-26 19:00:08] [EVENTO #16] Tecla regular: 'i'
+[2026-11-26 19:00:09] [EVENTO #17] Tecla regular: 'v'
+[2026-11-26 19:00:09] [EVENTO #18] Tecla regular: 'a'
+[2026-11-26 19:00:09] [EVENTO #19] Tecla especial: Key.space
+[2026-11-26 19:00:10] [EVENTO #20] Tecla regular: 'e'
+[2026-11-26 19:00:10] [EVENTO #21] Tecla regular: 'h'
+[2026-11-26 19:00:11] [EVENTO #22] Tecla regular: 'o'
+[2026-11-26 19:00:11] [EVENTO #23] Tecla regular: 'w'
+[2026-11-26 19:00:11] [EVENTO #24] Tecla especial: Key.space
+[2026-11-26 19:00:12] [EVENTO #25] Tecla regular: 'd'
+[2026-11-26 19:00:12] [EVENTO #26] Tecla regular: 'e'
+[2026-11-26 19:00:12] [EVENTO #27] Tecla regular: 't'
+[2026-11-26 19:00:13] [EVENTO #28] Tecla regular: 'e'
+[2026-11-26 19:00:13] [EVENTO #29] Tecla regular: 'c'
+[2026-11-26 19:00:13] [EVENTO #30] Tecla regular: 't'
+[2026-11-26 19:00:14] [EVENTO #31] Tecla regular: 'a'
+[2026-11-26 19:00:14] [EVENTO #32] Tecla regular: 'r'
+[2026-11-26 19:00:15] [EVENTO #33] Tecla especial: Key.enter
+[2026-11-26 19:00:16] [EVENTO #34] Tecla regular: 'p'
+[2026-11-26 19:00:16] [EVENTO #35] Tecla regular: 'y'
+[2026-11-26 19:00:16] [EVENTO #36] Tecla regular: 't'
+[2026-11-26 19:00:17] [EVENTO #37] Tecla regular: 'h'
+[2026-11-26 19:00:17] [EVENTO #38] Tecla regular: 'o'
+[2026-11-26 19:00:17] [EVENTO #39] Tecla regular: 'n'
+[2026-11-26 19:00:18] [EVENTO #40] Tecla especial: Key.backspace
+[2026-11-26 19:00:18] [EVENTO #41] Tecla regular: '3'
+[2026-11-26 19:00:18] [EVENTO #42] Tecla especial: Key.space
+[2026-11-26 19:00:19] [EVENTO #43] Tecla regular: 's'
+[2026-11-26 19:00:19] [EVENTO #44] Tecla regular: 'i'
+[2026-11-26 19:00:19] [EVENTO #45] Tecla regular: 'm'
+[2026-11-26 19:00:20] [EVENTO #46] Tecla regular: 'u'
+[2026-11-26 19:00:20] [EVENTO #47] Tecla regular: 'l'
+[2026-11-26 19:00:20] [EVENTO #48] Tecla regular: 'a'
+[2026-11-26 19:00:21] [EVENTO #49] Tecla regular: 'd'
+[2026-11-26 19:00:21] [EVENTO #50] Tecla regular: 'o'
+
+--------------------------------------------------------------------
+  RESUMO DA SESSAO
+--------------------------------------------------------------------
+
+[2026-11-26 19:00:21] Limite de 50 eventos atingido. Encerrando captura.
+[2026-11-26 19:00:21] Total de eventos registrados : 50
+[2026-11-26 19:00:21] Teclas regulares capturadas  : 44
+[2026-11-26 19:00:21] Teclas especiais capturadas  : 6  (space=4, enter=1, backspace=1)
+[2026-11-26 19:00:21] Duracao da sessao            : ~17 segundos
+[2026-11-26 19:00:21] Arquivo de saida             : audit_key_events.log
+[2026-11-26 19:00:21] Listener encerrado com sucesso.
+
+====================================================================
+  NOTA DEFENSIVA
+  Este log e gerado por um simulador educacional controlado.
+  Em um ataque real, este arquivo seria o vetor de exfiltracao.
+  Contramedidas: auditd, AppArmor, monitoramento SIEM, EDR.
+  Referencia MITRE ATT&CK: T1056.001 - Keylogging
+====================================================================
